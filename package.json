@@ -1,0 +1,9 @@
+{
+  "name": "interprete-flash",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "traducteur.js",
+  "dependencies": {
+    "@google/genai":"latest"
+  }
+}
